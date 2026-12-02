@@ -1,0 +1,9 @@
+Python 3.11.14 (CPython, macOS arm64)
+numpy 2.4.6
+scipy 1.17.1
+matplotlib 3.11.2
+mpmath 1.3.0
+sympy 1.14.0
+TeX Live 2026, pdfTeX 3.141592653-2.6-1.40.29
+latexmk 4.88
+Numerical library threads: 1

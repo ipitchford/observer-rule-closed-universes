@@ -1,0 +1,23 @@
+\subsection{An exact integral for complex observer states}\label{sec:complex}
+This subsection extends the real-amplitude ensemble to Hermitian observer densities. The worldline amplitudes $Z$ remain real, while a complex matrix $\omega$ specifies record and clone amplitudes. This is a mathematical extension; interpreting every such matrix as a physical preparation requires a compatible real structure. A globally real state in a fixed tensor-product real basis has a real reduced density matrix. The matrix $\omega$ defines the positive Hermitian density $\Omega=\omega^\dagger\omega$, giving $G=Z^{\mathsf T}\Omega Z$; the numerator in \eqref{eq:Q} becomes $|G_{ij}|^2$. Real orthogonal changes of the observer basis preserve the Gaussian ensemble. Choose one that diagonalises $\operatorname{Re}\Omega$, and write $\Omega=P+iD$ with $P=\diag(p_i)$, $D$ real antisymmetric, and $\tr P=1$. Positive semidefiniteness makes $D$ vanish on the null space of $P$, so zero coordinates can be removed. In this subsection the $p_i$ are eigenvalues of the real part and need not be eigenvalues of $\Omega$.
+
+For $n\ge2$, draw $t$ with beta density $\pi_n(t)=t^{-1/2}(1-t)^{(n-3)/2}/\mathrm B(1/2,(n-1)/2)$. After dividing out the two latent column lengths, the Gaussian pairs $(X_i,Y_i)$ have correlation $\sqrt t$. Flipping its sign leaves the observable unchanged. Introduce $u,v\ge0$ and define
+\begin{align*}
+ d_i&=1+2p_i(u+v)+4p_i^2(1-t)uv,\quad H=\prod_i d_i^{-1/2},\\
+ a_i&=\frac{1+2p_i v(1-t)}{d_i},\quad b_i=\frac{1+2p_i u(1-t)}{d_i},\quad c_i=\frac{\sqrt t}{d_i}.
+\end{align*}
+Then the mean for \emph{any} Hermitian record density, for two fixed real orthogonal matter labels, is the deterministic three-variable integral
+\begin{align}
+ F(\Omega,n)&=\int_0^1\pi_n(t)\,dt\int_0^\infty du\int_0^\infty dv\,H\,
+ \bigg[\Big(\sum_i p_i c_i\Big)^2+\sum_i p_i^2(a_i b_i+c_i^2) \nonumber\\[-2pt]
+ &\hspace{40mm}+\sum_{i<j}D_{ij}^{\,2}(a_i b_j+a_j b_i-2c_i c_j)\bigg]. \label{eq:herm}
+\end{align}
+For $n=1$ its value is one. Equation~\eqref{eq:pois} mixes these means at all genera. The dimension of the quadrature is independent of the number of records.
+
+To prove \eqref{eq:herm}, set $U=X^{\mathsf T}PX$ and $W=Y^{\mathsf T}PY$. Insert $1/(UW)=\int_0^\infty\int_0^\infty e^{-uU-vW}\,du\,dv$. The Gaussian density tilted by this exponential has total mass $H$ and covariance blocks with entries $a_i,b_i,c_i$. Wick contraction of $(X^{\mathsf T}PY)^2$ gives the first two terms. The imaginary part is $\sum_{i<j}D_{ij}(X_iY_j-X_jY_i)$. Distinct unordered pairs have zero cross expectation by sign symmetry, giving the last term. The integral is finite because the original ratio lies in $[0,1]$ by positivity of $\Omega$. This is a Gaussian quadratic-form ratio method \cite{smith} specialised to the two norms of the observer rule. As a check, a complex rank-one $\Omega$ gives $Q=1$ for nonzero preparations even when its real part has rank two. Omitting $D$ would miss that behaviour.
+
+For fixed $P$ the imaginary part can only increase the squared overlap of two real preparations, point by point. Equation~\eqref{eq:general} therefore gives the same lower bound $L(\lambda)$ for all Hermitian record densities. Orientation relative to the real structure can matter even at identical Schmidt spectrum. Compare $\Omega_1=\diag(4/5,1/5)$ with
+\[
+ \Omega_2=\begin{pmatrix}1/2&3i/10\\-3i/10&1/2\end{pmatrix}.
+\]
+Both have eigenvalues $4/5,1/5$. For $\Omega_2$, the planar identity for squared area gives $Q=0.36+0.64Q_{\rm flat}$ for every pair of records. As $n\to\infty$, the two real input directions become independent after projection onto the two rows: $AA^{\mathsf T}/n\to I_2$. The mean for $\Omega_2$ tends to $0.68$. The two-dimensional square-root formula used in \eqref{eq:ranktwo} gives $1/(\sqrt{4/5}+\sqrt{1/5})^2=5/9$ for $\Omega_1$. Thus even the whole observer entanglement spectrum does not determine a normalised transition probability when the relative real structure is unspecified. The transpose dependence in HUZ's unnormalised moments anticipated this possibility.

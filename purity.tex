@@ -1,0 +1,43 @@
+\section{Entanglement of a matter reference}\label{sec:reference-purity}
+
+This section tests whether the encoding preserves relative amplitudes by coupling matter to a reference system. Squared overlap compares two separately normalised preparations; an entangled reference also retains their relative weights. Trace-normalised Gaussian matrix products have a prior random-state interpretation \cite[Eqs.~(3), (30), and Appendix~B]{zpn}. The calculation here evaluates finite real two-level moments and their HUZ sector mixture, rather than introducing a new random-state ensemble. Prepare the matter and an $m$-level reference in $m^{-1/2}\sum_{i=1}^m |i\rangle|i\rangle$. If $Y$ has the encoded preparations as columns, the reference state is $\rho=K/\operatorname{tr}K$, with $K=Y^{\mathsf T}Y$ in the real sector. Its purity $\operatorname{tr}\rho^2$ is $1/m$ for a maximally entangled output and $1$ for a product output. Harlow, Usatyuk and Zhao also point out the random trace in their reference-purity calculation, following their published equation (4.13).
+
+For a flat observer of rank $r$, positive sector $n$, and $m=2$, define $c=2\sqrt{\det K}/\operatorname{tr}K$. Then $\operatorname{tr}\rho^2=1-c^2/2$. For any $u>0$ and $n,r\ge2$,
+\begin{equation}
+\mathbb E[c^u\mid n,r]=
+\frac{(n-1)(r-1)}{(n-1+u)(r-1+u)}
+\,{}_3F_2\!\left(\begin{matrix}u/2,(u+1)/2,1\\
+(n+1+u)/2,(r+1+u)/2\end{matrix};1\right).
+\label{eq:purity-moments}
+\end{equation}
+If $n=1$ or $r=1$, the map has rank one almost surely and all positive moments of $c$ vanish. Integer moments in (\ref{eq:purity-moments}) determine the distribution on $[0,1]$ and therefore the spectrum law of $\rho$, whose eigenvalues are $(1\pm\sqrt{1-c^2})/2$. Mixing over positive sectors uses the same weights as the overlap law.
+The mean second R\'enyi entropy in nats follows without interchanging a logarithm and an ensemble average:
+\[
+\mathbb E[-\log\operatorname{tr}\rho^2\mid n,r]
+=\sum_{j=1}^\infty \frac{\mathbb E[c^{2j}\mid n,r]}{j\,2^j}.
+\]
+Since $0\le c\le1$, the remainder after $J$ terms is at most $2^{-J}/(J+1)$.
+
+\emph{Derivation.} Write $Y=AX$, with independent standard Gaussian matrices $A$ of size $r\times n$ and $X$ of size $n\times2$. Conditional on $X$, the rows of $Y$ are independent normal vectors with covariance $X^{\mathsf T}X$. Thus $K$ has the law of $W_n^{1/2} W_r W_n^{1/2}$, where the $W_s$ are independent two-dimensional real Wishart matrices with $s$ degrees of freedom and identity scale. Set $x_s=[(\lambda_1-\lambda_2)/(\lambda_1+\lambda_2)]^2$ for the eigenvalues of $W_s$. Their standard joint density \cite[Eq.~(1)]{chiani} is proportional to $|\lambda_1-\lambda_2|(\lambda_1\lambda_2)^{(s-3)/2}e^{-(\lambda_1+\lambda_2)/2}$. Changing variables to trace and $x_s$ gives the classical ratio law $x_s\sim\operatorname{Beta}(1,(s-1)/2)$. Orthogonal invariance makes twice the relative eigenbasis angle $\theta$ uniform modulo $2\pi$ and independent of $x_n,x_r$. A direct $2\times2$ multiplication gives
+\[
+ c=\frac{\sqrt{(1-x_n)(1-x_r)}}{1+\sqrt{x_nx_r}\cos\theta}.
+\]
+Averaging its $u$th power over $\theta$ supplies the factor
+$\,{}_2F_1(u/2,(u+1)/2;1;x_nx_r)$. The two beta integrals can now be performed term by term since the angularly averaged series has nonnegative terms. They give (\ref{eq:purity-moments}).
+
+The first moment recovers the overlap. Conditional on the eigenvalues of $K$, its eigenbasis is uniform. In that basis rotated through an angle $\varphi$, the squared overlap $Q=K_{12}^2/(K_{11}K_{22})$ obeys $1-Q=c^2/[1-(1-c^2)\cos^2(2\varphi)]$. The angular average is $c$ for $c>0$ and extends to zero by continuity. Thus $\mathbb E[c]=1-\mathbb E[Q]$. The second moment gives the normalised reference purity. For example, as $r\to\infty$ at fixed $n$, $W_r/r\to I$ almost surely. The mean purity tends to $(n+3)/[2(n+1)]$, including the rank-one case.
+
+There is a closed benchmark at $n=r=2$. Here $a=\sqrt{1-x_n}$ and $b=\sqrt{1-x_r}$ are independent and uniform on $[0,1]$. Angular integration gives $\mathbb E[c^2\mid a,b]=a^2b^2/[b^2+(1-b^2)a^2]^{3/2}$. Integrating over $a$ and substituting $b=\cos t$ gives
+\[
+\mathbb E[c^2]=\int_0^{\pi/2}\cot^2 t\,\{\operatorname{arctanh}(\sin t)-\sin t\}\,dt
+=2-\int_0^{\pi/2}t\csc t\,dt=2-2\mathcal C .
+\]
+The middle equality follows by parts, using $\pi/2-t-\cot t$ as the primitive. The last integral equals $-2\int_0^{\pi/4}\log\tan t\,dt$, twice Catalan's constant $\mathcal C$. Thus the mean purity is $\mathcal C=0.91596559\ldots$ at the same ranks for which the mean squared overlap is $\log 2$.
+
+There is also a general formula for $m$ matter levels and arbitrary real observer weights. Conditional on the left factor $A$, let $\ell_a$ be the positive eigenvalues of $AA^{\mathsf T}$, including any observer weights absorbed into $A$. In its eigenbasis $K$ has the law of $\sum_a\ell_a z_a z_a^{\mathsf T}$ for independent standard normal $m$-vectors $z_a$. Write $X_a=\|z_a\|^2\sim\chi^2_m$ and $v_a=\ell_a X_a/\sum_b\ell_b X_b$. The normalised directions are independent and uniform on the unit sphere. Their mean squared overlap is $1/m$ for distinct directions and one for equal directions, giving
+\begin{equation}
+\mathbb E[\operatorname{tr}\rho^2\mid A]
+=\frac1m+\left(1-\frac1m\right)\mathbb E_X\!\left[\sum_a v_a^2\right].
+\label{eq:radial-purity}
+\end{equation}
+This reduces the trace normalisation to independent scalar gamma variables even for nonuniform spectra.

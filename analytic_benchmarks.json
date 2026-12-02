@@ -1,0 +1,18 @@
+{
+  "equal_purity_symbolic_residual": "0",
+  "heavy_weight_limit": "1",
+  "same_purity_worst_probability": "1/9",
+  "real_orientation_mean": "5/9",
+  "complex_orientation_mean": "17/25",
+  "complex_orientation_decimal": "0.68",
+  "polar_integral_mean": 0.5555555555555556,
+  "poisson_mean": 4,
+  "infinite_observer_floor": "0.32962638511048573185174414422524117759515190612061",
+  "reciprocal_poisson_mean": "1/4",
+  "norm_weighted_floor": "1/5",
+  "rank2_sector2_overlap": "0.69314718055994530941723212145817656807550013436025",
+  "rank2_sector3_overlap": "0.61370563888010938116553575708364686384899973127949",
+  "rank2_sector2_reference_purity": "0.91596559417721901505460351493238411077414937428167",
+  "renyi_tail_bound": "2**(-J)/(J+1)",
+  "assurance": "Symbolic identities and floating-point constants, not interval certification."
+}

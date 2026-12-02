@@ -1,0 +1,171 @@
+{
+  "seed": 2714412,
+  "standard_error_multiplier": 4,
+  "absolute_tolerance": 2e-08,
+  "cases": [
+    {
+      "name": "flat real",
+      "n": 5,
+      "real_diagonal": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "imaginary_upper_triangle": [],
+      "laplace_orders": [
+        32,
+        64,
+        96
+      ],
+      "quadrature": [
+        0.4271827539948081,
+        0.427182754008236,
+        0.42718275400830774
+      ],
+      "known": 0.4271827540084863,
+      "trials": 1000000,
+      "simulated": 0.4270022498496477,
+      "standard_error": 0.0003262181954461247,
+      "baseline": {
+        "trials": 120000,
+        "simulated": 0.42422678892761007,
+        "standard_error": 0.0009407220796358828
+      }
+    },
+    {
+      "name": "nonuniform real",
+      "n": 5,
+      "real_diagonal": [
+        0.55,
+        0.22,
+        0.17,
+        0.06
+      ],
+      "imaginary_upper_triangle": [],
+      "laplace_orders": [
+        32,
+        64,
+        96
+      ],
+      "quadrature": [
+        0.40795148240339,
+        0.40795148240550266,
+        0.40795148240547346
+      ],
+      "known": null,
+      "trials": 1000000,
+      "simulated": 0.4076322821101355,
+      "standard_error": 0.00031627291436329833,
+      "baseline": {
+        "trials": 120000,
+        "simulated": 0.40869517596912486,
+        "standard_error": 0.0009149213532992922
+      }
+    },
+    {
+      "name": "real part of complex example",
+      "n": 6,
+      "real_diagonal": [
+        0.35,
+        0.3,
+        0.19,
+        0.16
+      ],
+      "imaginary_upper_triangle": [],
+      "laplace_orders": [
+        32,
+        64,
+        96
+      ],
+      "quadrature": [
+        0.3518997265422964,
+        0.3518997265423691,
+        0.35189972654252455
+      ],
+      "known": null,
+      "trials": 1000000,
+      "simulated": 0.3520121993372627,
+      "standard_error": 0.00029686720456748245,
+      "baseline": {
+        "trials": 120000,
+        "simulated": 0.3495696491509062,
+        "standard_error": 0.0008552263575874981
+      }
+    },
+    {
+      "name": "complex mixed",
+      "n": 6,
+      "real_diagonal": [
+        0.35,
+        0.3,
+        0.19,
+        0.16
+      ],
+      "imaginary_upper_triangle": [
+        [
+          0,
+          1,
+          0.22
+        ],
+        [
+          2,
+          3,
+          0.1
+        ]
+      ],
+      "laplace_orders": [
+        32,
+        64,
+        96
+      ],
+      "quadrature": [
+        0.44766771462874233,
+        0.44766771462880584,
+        0.4476677146289384
+      ],
+      "known": null,
+      "trials": 1000000,
+      "simulated": 0.4476306500157965,
+      "standard_error": 0.00026871410871796896,
+      "baseline": {
+        "trials": 120000,
+        "simulated": 0.4466864734415924,
+        "standard_error": 0.0007758590810739354
+      }
+    },
+    {
+      "name": "complex pure",
+      "n": 6,
+      "real_diagonal": [
+        0.5,
+        0.5
+      ],
+      "imaginary_upper_triangle": [
+        [
+          0,
+          1,
+          0.5
+        ]
+      ],
+      "laplace_orders": [
+        32,
+        64,
+        96
+      ],
+      "quadrature": [
+        1.0000000000000049,
+        1.0000000000000098,
+        1.000000000000011
+      ],
+      "known": 1.0,
+      "trials": 1000000,
+      "simulated": 1.0,
+      "standard_error": 2.2720071160844417e-19,
+      "baseline": {
+        "trials": 120000,
+        "simulated": 1.0,
+        "standard_error": 6.533732694686425e-19
+      }
+    }
+  ]
+}

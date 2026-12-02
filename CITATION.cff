@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when using this research candidate."
+title: "Normalised observer overlaps in a closed-universe model"
+authors:
+  - family-names: "Anonymous"
+date-released: 2026-12-02
+version: "0.1.0-candidate"
+license: "CC0-1.0"
+type: article
+doi: "10.5281/zenodo.24763828"
+repository-code: "https://github.com/ipitchford/observer-rule-closed-universes"
+url: "https://evidencepress.org/releases/observer-rule-closed-universes/"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24763827"
+    description: "Concept DOI (all versions)"

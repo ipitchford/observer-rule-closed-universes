@@ -1,0 +1,252 @@
+{
+  "seed": 49119373,
+  "sector_benchmarks": [
+    {
+      "r": 1,
+      "n": 6,
+      "trials": 70000,
+      "numerical_formula_value": 1.0,
+      "empirical_mean": 1.0,
+      "standard_error": 5.781626124198133e-19
+    },
+    {
+      "r": 5,
+      "n": 1,
+      "trials": 70000,
+      "numerical_formula_value": 1.0,
+      "empirical_mean": 1.0,
+      "standard_error": 8.523110048698115e-19
+    },
+    {
+      "r": 2,
+      "n": 2,
+      "trials": 70000,
+      "numerical_formula_value": 0.6931471805599453,
+      "empirical_mean": 0.6945938004534125,
+      "standard_error": 0.0012855387847557499,
+      "density_mass": 0.9999999999988008,
+      "density_mean": 0.6931471805602321,
+      "density_mean_swapped": 0.6931471805602321,
+      "analytic_cdf_at_half": 0.2793643998473485,
+      "empirical_cdf_at_half": 0.2777428571428571
+    },
+    {
+      "r": 2,
+      "n": 3,
+      "trials": 70000,
+      "numerical_formula_value": 0.6137056388802193,
+      "empirical_mean": 0.6161865733757207,
+      "standard_error": 0.0013271718634619626,
+      "density_mass": 0.9999999999999974,
+      "density_mean": 0.6137056388801069,
+      "density_mean_swapped": 0.6137056388801471,
+      "analytic_cdf_at_half": 0.3633802276324187,
+      "empirical_cdf_at_half": 0.36128571428571427
+    },
+    {
+      "r": 3,
+      "n": 5,
+      "trials": 70000,
+      "numerical_formula_value": 0.42718275400840955,
+      "empirical_mean": 0.42609078068428247,
+      "standard_error": 0.0012330774973832673,
+      "density_mass": 1.000000000000105,
+      "density_mean": 0.4271827540084862,
+      "density_mean_swapped": 0.42718275400848493,
+      "analytic_cdf_at_half": 0.5817564147100676,
+      "empirical_cdf_at_half": 0.5832428571428572
+    },
+    {
+      "r": 6,
+      "n": 3,
+      "trials": 70000,
+      "numerical_formula_value": 0.40964511104089685,
+      "empirical_mean": 0.4090599319688918,
+      "standard_error": 0.0012150659483943403,
+      "density_mass": 1.0,
+      "density_mean": 0.4096451110408752,
+      "density_mean_swapped": 0.4096451110408746,
+      "analytic_cdf_at_half": 0.6046945473728996,
+      "empirical_cdf_at_half": 0.6062714285714286
+    },
+    {
+      "r": 8,
+      "n": 8,
+      "trials": 70000,
+      "numerical_formula_value": 0.2175299776364905,
+      "empirical_mean": 0.21684909560942012,
+      "standard_error": 0.0008266199383238821,
+      "density_mass": 1.0000000000000084,
+      "density_mean": 0.21752997763649473,
+      "density_mean_swapped": 0.21752997763649473,
+      "analytic_cdf_at_half": 0.8647724516405658,
+      "empirical_cdf_at_half": 0.8664428571428572
+    }
+  ],
+  "conditioned_poisson": [
+    {
+      "poisson_mean": 4,
+      "zero_sector": 0.01831563888873418,
+      "conditional_atom_at_one": 0.0746294414550962,
+      "infinite_rank_floor": 0.32962638511048553,
+      "rank_256_mean": 0.3313949183204905
+    },
+    {
+      "poisson_mean": 10,
+      "zero_sector": 4.5399929762484854e-05,
+      "conditional_atom_at_one": 0.00045401991009687764,
+      "infinite_rank_floor": 0.11302140888529759,
+      "rank_256_mean": 0.11587807008296869
+    },
+    {
+      "poisson_mean": 32,
+      "zero_sector": 1.2664165549094176e-14,
+      "conditional_atom_at_one": 4.052532975710188e-13,
+      "infinite_rank_floor": 0.03229417388170686,
+      "rank_256_mean": 0.03584800887397252
+    }
+  ],
+  "quadrature_diagnostics": [
+    {
+      "r": 2,
+      "n": 2,
+      "power": 0,
+      "stop": 1.0,
+      "estimated_absolute_error": 4.209044224268155e-11
+    },
+    {
+      "r": 2,
+      "n": 2,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.454925152051146e-12
+    },
+    {
+      "r": 2,
+      "n": 2,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.454925152051146e-12
+    },
+    {
+      "r": 2,
+      "n": 2,
+      "power": 0,
+      "stop": 0.5,
+      "estimated_absolute_error": 3.1015678897111487e-15
+    },
+    {
+      "r": 2,
+      "n": 3,
+      "power": 0,
+      "stop": 1.0,
+      "estimated_absolute_error": 1.1102230246251537e-14
+    },
+    {
+      "r": 2,
+      "n": 3,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 6.813501306269863e-15
+    },
+    {
+      "r": 3,
+      "n": 2,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 6.8135013062703096e-15
+    },
+    {
+      "r": 2,
+      "n": 3,
+      "power": 0,
+      "stop": 0.5,
+      "estimated_absolute_error": 4.034330954110417e-15
+    },
+    {
+      "r": 3,
+      "n": 5,
+      "power": 0,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.267258788216156e-11
+    },
+    {
+      "r": 3,
+      "n": 5,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.304507261791869e-11
+    },
+    {
+      "r": 5,
+      "n": 3,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.3044487998318353e-11
+    },
+    {
+      "r": 3,
+      "n": 5,
+      "power": 0,
+      "stop": 0.5,
+      "estimated_absolute_error": 6.458793663344981e-15
+    },
+    {
+      "r": 6,
+      "n": 3,
+      "power": 0,
+      "stop": 1.0,
+      "estimated_absolute_error": 1.9456051861868236e-12
+    },
+    {
+      "r": 6,
+      "n": 3,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.322653823280265e-13
+    },
+    {
+      "r": 3,
+      "n": 6,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.3224486931901106e-13
+    },
+    {
+      "r": 6,
+      "n": 3,
+      "power": 0,
+      "stop": 0.5,
+      "estimated_absolute_error": 6.7134580935868066e-15
+    },
+    {
+      "r": 8,
+      "n": 8,
+      "power": 0,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.011956275061235e-11
+    },
+    {
+      "r": 8,
+      "n": 8,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.4978305073396406e-11
+    },
+    {
+      "r": 8,
+      "n": 8,
+      "power": 1,
+      "stop": 1.0,
+      "estimated_absolute_error": 2.4978305073396406e-11
+    },
+    {
+      "r": 8,
+      "n": 8,
+      "power": 0,
+      "stop": 0.5,
+      "estimated_absolute_error": 9.600902868729009e-15
+    }
+  ],
+  "numerical_assurance": "Floating-point evaluation, not interval-certified digits."
+}

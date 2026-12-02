@@ -1,0 +1,126 @@
+\section{How many matter directions can one observer preserve?}
+\label{sec:capacity}
+A variance for one transition amplitude asks how a specified experiment fares. A matter Hilbert space makes a stronger promise: its inner product should work for every superposition in that space in the same realisation of the theory. We now give an exact asymptotic criterion for this second promise. All matter subspaces and observer densities in this section are prescribed independently of the random amplitudes; the densities and weight vectors are deterministic along each sequence. Gaussian rotational invariance lets us take the first $k$ matter coordinates.
+
+Condition on a nonempty sector of size $n$. After removing the common sector scale the Gram matrix has the law
+\begin{equation}
+ K=\frac1n B^{\mathsf T} A^{\mathsf T} P A B,\qquad
+ P=\mathrm{diag}(p_1,\ldots,p_r),\quad \sum_i p_i=1 ,
+ \label{eq:capK}
+\end{equation}
+where $A$ is $r\times n$, $B$ is $n\times k$, and all entries are independent standard real Gaussians. Here $p_i$ are the record weights. Write $p_* = \max_i p_i$ and $s_2=\sum_i p_i^2$. For one fixed unit vector $x$, rotational invariance of the rows of $A$ gives
+\begin{equation}
+ x^{\mathsf T}Kx\ \overset{\rm law}= \frac{\chi_n^2}{n}\sum_i p_i Z_i^2,\qquad
+ \mathrm{Var}(x^{\mathsf T}Kx)=2s_2+2/n+4s_2/n,
+ \label{eq:capfixed}
+\end{equation}
+with independent factors and independent standard normals $Z_i$.
+
+\paragraph{Theorem 2 (uniform preservation).}\label{thm:capacity}
+For any sequence with $k\to\infty$ and $n\ge1$, the following are equivalent:
+\begin{enumerate}
+\item $\|K-I_k\|_{\rm op}\to0$ in probability;
+\item with probability tending to one the map is injective, and the maximum absolute overlap between the normalised images of orthogonal matter rays tends to zero in probability;
+\item $k/n\to0$ and $kp_*\to0$.
+\end{enumerate}
+Define the min-entropy $H_{\min}(p)=-\log p_*$. The uniform scale is therefore the smaller of $n$ and $\exp H_{\min}(p)=1/p_*$; a vanishing error requires a dimension of smaller order than both. A fixed-amplitude variance instead measures the purity $s_2$. The theorem concerns a given matter space and its unmodified encoding. An observer who redesigns the space after learning the amplitudes faces a different question.
+
+\paragraph{Proof.}
+For any probability vector $s$, put $W_s=\sum_i s_i g_i g_i^{\mathsf T}$ for independent standard Gaussian vectors in $\mathbb R^k$. Let $u$ be uniform on $n$ sites. Conditioning on $B$ in \eqref{eq:capK} gives
+\begin{equation}
+ K\ \overset{\rm law}=\ W_u^{1/2}W_p W_u^{1/2},
+ \label{eq:capfactor}
+\end{equation}
+where the two Wishart matrices on the right are independent. The identity holds also when $W_u$ is singular: it follows directly from the conditional covariance of each Gaussian row of $AB/\sqrt n$.
+
+Here is a finite-sample bound. For $t>0$ and $L=k\log9+t$ set
+\[
+ d_s=4\sqrt{L\sum_i s_i^2}+4 L\max_i s_i .
+\]
+Then $\mathbb P(\|W_s-I\|_{\rm op}>d_s)\le2e^{-t}$. Indeed, in each fixed direction the centred quadratic form is $\sum_i s_i(Z_i^2-1)$. The logarithmic moment generating function is at most $z^2\sum s_i^2/(1-2z\max s_i)$ for $0<z<(2\max s_i)^{-1}$, and at most $z^2\sum s_i^2$ for the negative tail. Chernoff's bound at $2\sqrt{L\sum s_i^2}+2L\max s_i$, a $1/4$-net of size at most $9^k$, and the factor two extending the quadratic-form bound to the whole sphere prove the claim. It follows from \eqref{eq:capfactor} that
+\begin{equation}
+ \mathbb P\big(\|K-I\|_{\rm op}>d_u+d_p+d_ud_p\big)\le4e^{-t}.
+ \label{eq:capbound}
+\end{equation}
+Taking $t=k$ and using $\sum s_i^2\le\max s_i$ proves sufficiency. This use of compound-Wishart concentration is standard \cite[Theorem~1]{czl}.
+
+For necessity, convergence in the first assertion implies that the fixed-direction variable in \eqref{eq:capfixed} converges to one in probability. Its fourth moment is bounded uniformly, since each independent factor is a convex combination of squared standard normals and $\mathbb E Z^8=105$. Its variance must therefore vanish. Equation~\eqref{eq:capfixed} gives $s_2\to0$ and $n\to\infty$. For $s=p$ or $u$, take the unit vector $v=g_j/\|g_j\|$ associated with a largest weight $s_j$. Its Rayleigh quotient satisfies
+\[
+ v^{\mathsf T}W_s v=s_j\|g_j\|^2+\sum_{i\ne j}s_i(v^{\mathsf T}g_i)^2
+ =ks_j(1+o_{\mathbb P}(1))+1-s_j+o_{\mathbb P}(1).
+\]
+The last sum has variance $2\sum_{i\ne j}s_i^2\to0$. If $k\max s_i$ stays bounded away from zero along a subsequence, $\lambda_{\max}(W_s)$ therefore exceeds one by a fixed amount with probability tending to one. Take first $s=u$ and use a top eigenvector of $W_u$ in \eqref{eq:capfactor}: the Rayleigh quotient equals $\lambda_{\max}(W_u)$ times an independent weighted chi-square variable of mean one and variance $2s_2\to0$. The same argument applies for $s=p$, since reversing the factors preserves the eigenvalues (the two matrices are $T^{\mathsf T}T$ and $TT^{\mathsf T}$ for $T=W_p^{1/2}W_u^{1/2}$). Both assertions in the third item follow.
+
+The sharp angle bound is the classical Wielandt inequality \cite[Corollary~2.7 and Proposition~3.3]{ls}. For completeness, if $K$ has extreme eigenvalues $M\ge m>0$, the largest overlap of encoded orthogonal rays is $(M-m)/(M+m)$. To see this, restrict $K$ to the plane of an orthonormal pair. For plane eigenvalues $a\ge b>0$, its off-diagonal entry has absolute value at most $(a-b)/2$, and its determinant is $ab$. The squared normalised overlap increases with the squared off-diagonal entry at fixed determinant. Taking the bisectors of the extreme eigenvectors attains the global bound. Thus the first item implies the second. Conversely, injectivity requires $n\ge k$. Write $C=A^{\mathsf T}PA/n$. Conditional on $A$, $\mathrm{tr}(K)/k$ has mean $\mathrm{tr}(C)$ and variance $2\mathrm{tr}(C^2)/k$. Since $\mathrm{Var}(\mathrm{tr}(C))=2s_2/n$ and $\mathrm{tr}(C^2)\le\mathrm{tr}(C)^2$, it follows that $\mathrm{tr}(K)/k\to1$ in probability whenever $n\ge k\to\infty$. The second item forces $M/m\to1$, so the largest and smallest eigenvalues both tend to one. This proves all three equivalences.\hfill$\square$
+
+\paragraph{Same purity, different quantum predictions.}
+Let $k=h$, $n=h^3$, and $R=h^4$ for integers $h\ge2$. The first observer puts equal mass on $h^2$ records, with zero mass on the other $R-h^2$. The second puts mass
+\[
+ a=\frac{1+\sqrt{(R-1)(R/h^2-1)}}{R}
+\]
+on one record and shares $1-a$ equally among the remaining $R-1$. Both observers have $s_2=h^{-2}$ exactly, hence identical fixed-direction variances in \eqref{eq:capfixed}. The first observer satisfies the uniform criterion. For the second, $ha\to1$. Its diffuse $R-1$ terms equal $(1-a)I+o_{\mathbb P}(1)$ in operator norm by the one-factor bound, and its exceptional term has a single eigenvalue $a\chi_h^2\to1$. The sector factor $W_u$ tends to the identity in operator norm. Consequently $\lambda_{\max}(K)\to2$ and $\lambda_{\min}(K)\to1$ in probability. Orthogonal bisectors of the two extreme eigenvectors acquire a squared normalised overlap tending to $1/9$. The witnessing rays depend on the realisation. No fixed pair has been predicted to register that discrepancy.
+
+\paragraph{Complex record states and complex matter superpositions.}
+The growing-subspace criterion extends to an arbitrary positive Hermitian record density $\Omega$ and the complex span of the $k$ prescribed matter labels:
+\begin{equation}
+ \|K-I\|_{\rm op}\ \xrightarrow{\Prob}\ 0
+ \quad\Longleftrightarrow\quad k/n\to0\ \ \hbox{and}\ \ k\|\Omega\|_{\rm op}\to0 .
+ \label{eq:complex-cap}
+\end{equation}
+Here $K=B^{\mathsf T}A^{\mathsf T}\Omega AB/n$ and the real Gaussian arrays still implement the same surface rule. Conditioning on $B$ gives \eqref{eq:capfactor} with $W_\Omega=X^{\mathsf T}\Omega X$ for a fresh real Gaussian array $X$. For each complex unit $z$, $(Xz)^\dagger\Omega(Xz)$ is a positive quadratic form in the real standard normal entries of $X$. Its coefficient matrix has trace one since $\mathbb E W_\Omega=I$. Its operator norm is at most $\|\Omega\|_{\rm op}$ since $\|Xz\|\le\|X\|_{\rm F}$. The sum of the squares of its eigenvalues is consequently at most $\|\Omega\|_{\rm op}$. Diagonalising this real quadratic form and applying the same tail estimate on a net of size $9^{2k}$ proves sufficiency. For necessity, norm convergence implies convergence of the real quadratic forms uniformly on the real unit sphere, so the real theorem applied to $\operatorname{Re}\Omega$ gives $k/n\to0$ and $k\|\operatorname{Re}\Omega\|_{\rm op}\to0$. The positive-matrix inequality $\Omega\le2\operatorname{Re}\Omega$ follows from positivity of $\overline\Omega$.
+
+The same criterion gives injectivity and vanishing maximum overlap on orthogonal complex rays. The extremal-angle proof above applies to a Hermitian two-plane after a phase choice makes its off-diagonal entry real. Conversely, injectivity forces $n\ge k$; the trace of $K$ equals the trace of its real part, already shown to concentrate after division by $k$ in this regime. Thus the uniform threshold uses the largest eigenvalue of the observer density even though, as Section~\ref{sec:complex} shows, its eigenvalues alone do not determine the exact transition probability for one finite pair.
+
+\subsection{Weighted intermediate coordinates and finite errors}
+The same proof treats nonuniform weights in the intermediate space and quantifies the effect of a finite number of heavy weights. Suppose the amplitude matrix is $P^{1/2} A\,\diag(\sqrt{w_\ell}) B$ with $w_\ell\ge0$, $\sum_\ell w_\ell=1$, and independent standard real Gaussian entries in the two factors. Conditioning on $B$ replaces $W_u$ in \eqref{eq:capfactor} by $W_w$. The Gram-matrix convergence criterion becomes exactly $k\max_\ell w_\ell\to0$ and $k\max_a p_a\to0$. Sufficiency is \eqref{eq:capbound} with $w$ in place of $u$. For necessity the squared norm in a fixed direction is the product of independent $p$- and $w$-weighted chi-squares, so its variance tending to zero forces both purities to vanish. The heaviest-row argument in the proof then applies to both factors. This weighted calculation concerns the mean-normalised Gram norm. 
+
+\paragraph{Proposition 3 (finite heavy weights).}\label{prop:spikes}
+The uniform criterion detects whether errors vanish. A finite number of weights
+at its boundary also determines a nonzero limiting error. Let $p^{(k)}$ and
+$w^{(k)}$ be deterministic probability vectors, and let
+$K_k=W_w^{1/2}W_pW_w^{1/2}$ of dimension $k\to\infty$, where
+$W_s=\sum_i s_i g_i g_i^{\mathsf T}$ and all standard real Gaussian rows are
+independent within and between the two factors. The vector lengths may vary with
+$k$. Suppose that for fixed integers $a,b\ge0$,
+\[
+ kp_j\to c_j\ge0\ (1\le j\le a),\qquad
+ kw_l\to d_l\ge0\ (1\le l\le b),\qquad
+ k\max_{j>a}p_j\to0,\quad k\max_{l>b}w_l\to0.
+\]
+The limits $c_j,d_l$ are finite. Put $C=\max\{0,c_1,\ldots,c_a,d_1,\ldots,d_b\}$.
+Then the $a+b$ largest eigenvalues of $K_k$ converge in probability to the
+decreasing rearrangement of $1+c_j,1+d_l$. All its other eigenvalues converge
+uniformly to one. In particular,
+\[
+ \|K_k-I\|_{\rm op}\xrightarrow{\Prob} C,\qquad
+ \max_{x\perp y} Q(x,y)\xrightarrow{\Prob}\left(\frac{C}{2+C}\right)^2.
+\]
+Here $Q(x,y)=|x^{\mathsf T}K_ky|^2/[(x^{\mathsf T}K_kx)(y^{\mathsf T}K_ky)]$.
+The maximum is over unit real input vectors on the injective event, whose
+probability tends to one; set it to zero off that event. For $a+b=0$ the
+eigenvalue-list assertion is empty.
+
+\paragraph{Proof.}
+The distinguished weights have total mass $O(k^{-1})$. Apply the weighted
+Gaussian concentration bound to each remaining sum after dividing by its total
+mass. Its largest weight is $o(k^{-1})$, so the sum is $I+o_{\mathbb P}(1)$ in
+operator norm. Write $u_j=g_j/\sqrt{k}$ and $v_l=h_l/\sqrt{k}$ for the distinguished
+independent Gaussian rows. There are only $a+b$ such vectors, so their Gram
+matrix tends to the identity in probability. Thus
+\[
+ W_p=I+\sum_j c_j u_ju_j^{\mathsf T}+o_{\mathbb P}(1),\qquad
+ W_w=I+\sum_l d_l v_lv_l^{\mathsf T}+o_{\mathbb P}(1).
+\]
+Both operator norms are bounded in probability. Orthogonality between the two
+finite families implies $(W_w-I)u_j=o_{\mathbb P}(1)$ in Euclidean norm. The identity
+\[
+ (W_w^{1/2}-I)u_j=(W_w^{1/2}+I)^{-1}(W_w-I)u_j
+\]
+and $\|(W_w^{1/2}+I)^{-1}\|\le1$ therefore give $W_w^{1/2}u_j=u_j+o_{\mathbb P}(1)$.
+Substitution into the product yields
+$K_k=I+\sum_j c_j u_ju_j^{\mathsf T}+\sum_l d_l v_lv_l^{\mathsf T}
++o_{\mathbb P}(1)$ in operator norm. The finite Gram matrix and Weyl's eigenvalue
+inequality give the asserted eigenvalue limits. The minimum tends to one and the
+maximum to $1+C$; the sharp angle formula gives the probability limit. This is a
+finite-rank consequence of the same Gaussian estimates, not a new general
+random-matrix universality claim; for broader finite-rank perturbation results see \cite{bgn}.\hfill$\square$

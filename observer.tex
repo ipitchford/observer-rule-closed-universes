@@ -1,0 +1,230 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=23mm,bottom=24mm]{geometry}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor,hyperref}
+\definecolor{berry}{RGB}{108,43,73}
+\hypersetup{colorlinks=true,linkcolor=berry,citecolor=berry,urlcolor=berry,pdftitle={Normalised observer overlaps in a closed-universe model},pdfauthor={Anonymous}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\diag}{\operatorname{diag}}
+\setlength{\emergencystretch}{2em}
+\title{\bfseries Normalised observer overlaps\\ in a closed-universe model\\[4pt]
+\large Exact probabilities and uniform preservation of prescribed matter spaces}
+\author{Anonymous}
+\date{2 December 2026\\[2pt] \small DOI \href{https://doi.org/10.5281/zenodo.24763828}{10.5281/zenodo.24763828}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Harlow, Usatyuk and Zhao propose that an observer in a closed universe can recover a quantum description of matter. In their model, two perfectly distinguishable matter preparations with real amplitudes acquire random lengths and a random overlap. What is the probability of confusing them after each state is normalised in the same realisation? We evaluate this probability by summing surfaces with any number of handles under HUZ's rules for noninteracting particle paths, conditional on nonzero preparation norms. The amplitudes are products of two independent Gaussian matrices with a Poisson-distributed intermediate dimension: the known Peng--Tian--Yu doubleton ensemble. For $r$ equally weighted observer records and intermediate dimension $n$, the squared overlap follows a classical correlation distribution. Its residual mean as $r$ grows is the conditional mean of $1/n$. We also ask when the encoding preserves every state in a prescribed matter space of dimension $k\to\infty$, chosen independently of the amplitudes. Uniform preservation holds precisely when $k/n\to0$ and $k\|\Omega\|_{\rm op}\to0$: the matter dimension must be small compared with both the intermediate dimension and the reciprocal of the largest observer weight. Here $\Omega$ describes the observer's record weights, which sum to one, and $\|\Omega\|_{\rm op}$ is its largest eigenvalue. In this limit, distinct inputs remain distinct and the largest squared overlap between encoded orthogonal states tends to zero in probability. Complex Hermitian observer matrices are treated as a mathematical extension of the real model. Observers with the same sum of squared weights can have different uniform errors; finitely many heavy weights give an explicit limiting error. These results concern the fixed encoding, without optimizing observer operations.
+\end{abstract}
+
+\section{Which probability does the observer need?}
+Suppose an observer can prepare either of two orthogonal matter states. An ideal projection onto the first state would never accept the second. A universe with a compact spatial slice and no spatial boundary poses a difficulty for this experiment. With no asymptotic boundary, some gravitational path integrals assign the closed universe only one physical state in each fixed theory. Under that description, any two nonzero preparations define the same ray. Harlow, Usatyuk and Zhao (HUZ) \cite{huz} propose retaining a copy of the observer's classical record in the computation of inner products. Different matter preparations then give different vectors of amplitudes, indexed by the retained record. Their construction copies a distinguished set of mutually orthogonal records.
+
+Let $v_i$ be the vector for matter preparation $i$, and $G_{ij}=v_i^{\mathsf T}v_j$. In a fixed realisation, the probability for the projector onto the ray of $v_i$ to accept $v_j$ is
+\begin{equation}
+ Q_{ij}=\frac{G_{ij}^2}{G_{ii}G_{jj}}. \label{eq:Q}
+\end{equation}
+It lies between zero and one. This is a benchmark for the specified projector on encoded rays; implementing that projector inside a closed universe is a separate question. HUZ identify the ensemble mean of this ratio on p.~18 of the published paper, in the discussion following Eq.~(4.11). They compute unnormalised moments and infer the leading large-entropy behaviour. They leave the normalised average unevaluated. It matters which quantity one averages: a large-norm realisation contributes more to an average of unnormalised inner products, while the projector in \eqref{eq:Q} assigns a probability within each realisation.
+
+The calculation uses established probability. The Poisson mixture of Gaussian-product (doubleton) ensembles is due to Peng, Tian and Yu \cite{pty}; the finite-sector density is a specialization of a classical correlation formula \cite{ly}. HUZ's appendix B already contains a related two-factor code. Our contribution is to evaluate the realisation-wise normalized observable in that setting, including its sector mixture and reference-state statistics, and to prove an if-and-only-if threshold for uniform preservation by the prescribed encoding. The concentration and angle inequalities used in that proof are standard; we give the product-model converse and a finite-error consequence explicitly. None of these statements optimizes over reconstructed measurements.
+
+We evaluate the normalisation problem in the orientable topological model of HUZ \S4.2. We use distinct, real orthogonal matter labels and the gravitational ensemble conditioned on the preparations having nonzero norm. Section~\ref{sec:counts} derives that measure and audits a four-boundary coefficient. Section~\ref{sec:law} gives the probability density and mean for equally weighted records. Section~\ref{sec:interpret} extracts the overlap floor, treats general spectra and shows how norm weighting alters the answer. Section~\ref{sec:reference-purity} treats an entangled reference. Section~\ref{sec:capacity} asks how many matter directions the encoding can preserve at once and quantifies errors from heavy weights. Section~\ref{sec:comparison} compares codes and gives a thermal Gaussian benchmark. These tests probe features that a single transition cannot reveal.
+
+Observer prescriptions need not agree: Akers et al. compare the record-copy and observer-worldline rules in holographic maps \cite{akers}. Harlow's later Hartle--Hawking construction includes observer creation and annihilation \cite{harlow}. Its same-species two-particle boundary data permit disk contractions; the observer and matter species here are distinct. Improved reconstruction operators can also change operational errors \cite{higginbotham}. We keep the record-copy rule, encoding and projector fixed.
+
+\section{From the surface sum to a probability measure}\label{sec:counts}
+This section turns the worldline counting rules into a probability measure and checks its four-boundary moment against the published formula.
+\paragraph{Boundary data.}
+A labelled circular boundary carries one observer endpoint $a$ and one matter endpoint $i$. On each connected surface, free worldlines pair endpoints of like species and equal labels. As in HUZ \S2.2, the model omits closed matter loops and assigns no additional multiplicity to homotopically different paths. Let $S_0>0$, $x=e^{-2S_0}$ and $h=(1-x)^{-1}$. A connected orientable surface of genus $g$ with $b$ specified boundaries carries weight $\exp[S_0(2-2g-b)]$. Dividing the partition function by its vacuum value removes disconnected components with no marked boundaries. Summing the handles on a component gives
+\begin{equation}
+ w_b=\frac{e^{(2-b)S_0}}{1-e^{-2S_0}}
+     =\lambda x^{b/2},\qquad \lambda=\frac1{x(1-x)}.
+ \label{eq:wb}
+\end{equation}
+The integer $N$ below is the discrete boundary-dimension label in the statistical representation. A complete realisation fixes the continuous amplitudes as well as $N$.
+
+\paragraph{Representation.}
+Let $N$ be Poisson with mean $\lambda$. Given $N=n$, take independent real standard Gaussian matrices $A$ of size $r\times n$ and $B$ of size $n\times k$. For $P=\diag(p_1,\ldots,p_r)$ with $p_a>0$ and $\sum_a p_a=1$, the unweighted boundary amplitude array, encoded matter columns and Gram matrix are respectively
+\begin{equation}
+ Z=\sqrt{x}\,AB,\qquad V=P^{1/2}Z,\qquad G=V^{\mathsf T}V .
+ \label{eq:repr}
+\end{equation}
+Zero-weight records can be discarded. $P$ is the observer's reduced real density matrix in an orthogonal eigenbasis. Contracting the copied labels gives the sum over $a$ in $G_{ij}$. The formulas in this section assume that the record density matrix and matter preparations are real in the chosen real structure. Section~\ref{sec:complex} removes the first assumption.
+
+To prove the representation, attach independent Gaussian vectors $a_\ell,b_\ell$ to each of $N$ terms. Wick's rule evaluates the moment of $(a_\ell)_{a_1}(b_\ell)_{i_1}\cdots(a_\ell)_{a_b}(b_\ell)_{i_b}$ as the product of the two sums over pairings. A compound Poisson sum has joint cumulants equal to $\lambda$ times the raw joint moments of one term. The scale $\sqrt{x}$ on each boundary gives exactly $w_b$ for each connected component. The moment--cumulant relation sums over all partitions of the labelled boundaries, as required by the disconnected surface sum. Equivalently, for a real source matrix $J$ in a neighbourhood of zero,
+\begin{equation}
+ \E \exp\{\tr(J^{\mathsf T}Z)\}
+ =\exp\!\left\{\lambda\left[\det(I-xJ^{\mathsf T}J)^{-1/2}-1\right]\right\}.
+ \label{eq:mgf}
+\end{equation}
+Integrating a pair of independent Gaussian vectors gives the determinant. Local existence of this moment generating function fixes the finite-array law uniquely. The multi-flavour doubleton ensemble of Peng, Tian and Yu \cite{pty}, Eqs.~(4.20) and (4.29), already gives \eqref{eq:mgf}: take their propagator parameter to be one and their symmetric source to be $T=(\sqrt{x}/2)\left(\begin{smallmatrix}0&J\\J^{\mathsf T}&0\end{smallmatrix}\right)$. Then $\det(I-2T)=\det(I-xJ^{\mathsf T}J)$. Usatyuk, Wang and Zhao derive the same $\lambda$ in the corresponding single-matter model \cite{uwz}. We use this known representation to evaluate a ratio of random inner products.
+
+For $n>0$, each prescribed column is nonzero almost surely. At $n=0$ every preparation has zero norm. Our main average uses
+\begin{equation}
+ \Prob(N=n\mid N>0)=\frac{\lambda^n}{n!(e^\lambda-1)},\quad n\ge1 .
+ \label{eq:pois}
+\end{equation}
+The omitted mass is $e^{-\lambda}$. Conditioning on the existence of a ray is an explicit choice. Section~\ref{sec:interpret} also evaluates a prescription in which preparation norms weight realisations.
+
+\paragraph{A four-boundary consistency test.}
+For $i\ne j$, put $s_2=\sum_a p_a^2$. Two cylinders contribute $h^2s_2$ to $\E G_{ij}^2$. On a connected four-boundary surface, the matter pairing is unique and the three observer pairings sum to $1+2s_2$. Hence
+\begin{align}
+ \E G_{ii}&=h,\nonumber\\
+ \E G_{ij}^{\,2}&=h^2s_2+xh(1+2s_2),&
+ \E G_{ii}G_{jj}&=h^2+xh(1+2s_2). \label{eq:raw}
+\end{align}
+The label and pairing counts agree with HUZ: their factor $(1+2\delta_{ij})(1+e^{-S_2}+\tr\omega\omega^{\mathsf T})$ reduces to $1+2s_2$ for the real observer and distinct matter labels used here, so the discrepancy below concerns only the genus factor. Only the disconnected contractions differ in the two fourth-order expressions. The same coefficients follow by differentiating \eqref{eq:mgf}. With $h^2$ taken outside, the connected coefficient in \eqref{eq:raw} is $x(1-x)=1/\lambda$. The published HUZ Eq.~(4.11) prints $x(1+x)$ in that position. The connected sum of a four-holed sphere and its handles is $x+x^2+x^3+\cdots$. The printed expression expands as $x+3x^2+5x^3+\cdots$. At $x=1/2$ the two connected weights per allowed pairing are $1$ and $3$. The same connected coefficient appears in HUZ Eq.~(4.13). This discrepancy follows under the stated surface rules and leaves the leading $x$ term of HUZ Eq.~(4.12) intact. A direct test uses four double labels $(a,i),(a,j),(b,j),(b,i)$ with $a\ne b$ and $i\ne j$. The forced matter and observer pairings form one cycle touching all four boundaries. This isolates the connected term with coefficient one at every genus. Our distribution uses \eqref{eq:wb} throughout.
+
+\section{Exact law for two orthogonal preparations}\label{sec:law}
+This section evaluates the squared overlap for two prescribed labels. Take a flat observer, $p_a=1/r$, and a nonempty sector $n$. Write $Q=Q_{ij}$ for $i\ne j$. The common scale $x/r$ cancels. For $r=1$ or $n=1$, $Q=1$ almost surely. For $r,n\ge2$ set $a=r/2$, $b_r=(r-1)/2$, $b_n=(n-1)/2$, with $\mathrm B$ the beta function. We use the usual hypergeometric series \( {}_pF_q(\boldsymbol a;\boldsymbol b;z)=\sum_{j\ge0}[\prod_i(a_i)_j/\prod_l(b_l)_j]z^j/j! \), with $(a)_j=\Gamma(a+j)/\Gamma(a)$.
+
+\paragraph{Theorem 1 (sector law).}
+For $0<q<1$ the density of $Q$ is
+\begin{equation}
+ f_{r,n}(q)=
+ \frac{q^{-1/2}(1-q)^{b_r-1}}{\mathrm B(1/2,b_r)}
+ \frac{\mathrm B(1/2,b_n+a)}{\mathrm B(1/2,b_n)}
+ \,{}_2F_1\!\left(a,a;\frac{r+n}{2};q\right).
+ \label{eq:density}
+\end{equation}
+For every $s>0$ the complementary moments are
+\begin{equation}
+ \E(1-Q)^s=
+ \frac{(b_r)_s(b_n)_s}{(r/2)_s(n/2)_s}
+ \,{}_3F_2\!\left(s,s,\tfrac12;\tfrac r2+s,\tfrac n2+s;1\right).
+ \label{eq:moments}
+\end{equation}
+In particular, the quantity in HUZ at fixed $n$ equals
+\begin{equation}
+ F(r,n)=\E Q=1-\frac{(r-1)(n-1)}{rn}
+ \,{}_3F_2\!\left(1,1,\tfrac12;1+\tfrac r2,1+\tfrac n2;1\right).
+ \label{eq:mean}
+\end{equation}
+The full probability law is invariant when $r$ and $n$ are interchanged. This equality concerns the statistics of a flat observer in a fixed sector. The observer rank and gravitational sector size have different physical roles.
+
+\paragraph{Proof.}
+The two relevant columns of $B$ have independent uniform directions on the unit sphere in $\R^n$. Their squared cosine $T$ is $\mathrm{Beta}(1/2,b_n)$ by a rotation to the first coordinate; see \cite[Proposition~3.1 and the following paragraph, with $d=n-1$]{ko}. Given $T=t$, their images under $A$, up to positive scales and an immaterial sign, are $X$ and $\sqrt{t}\,X+\sqrt{1-t}\,Y$ for independent standard normal $r$-vectors $X,Y$. This single-projection problem is the ordinary Gaussian sample-correlation problem, with $r$ uncentred coordinates, or $r+1$ observations if the sample mean is fitted \cite{ko}.
+
+Condition on $X$. Divide the second vector by $\sqrt{1-t}$. The squared component along $X$ has a noncentral chi-square law with one degree of freedom and noncentrality $t\|X\|^2/(1-t)$. Its squared orthogonal component is an independent central $\chi^2_{r-1}$. The noncentral chi-square is the mixture $\chi^2_{1+2J}$, with $J$ Poisson of mean $t\|X\|^2/[2(1-t)]$, as can be seen by expanding its Laplace transform. Integrating $\|X\|^2\sim\chi^2_r$ gives
+\begin{equation}
+ \Prob(J=j\mid t)=\frac{(a)_j}{j!}(1-t)^a t^j,\qquad
+ Q\mid J=j,t\sim\mathrm{Beta}(j+\tfrac12,b_r).
+ \label{eq:mixture}
+\end{equation}
+Insert the two beta densities and integrate $t$ term by term. In the coefficient of $q^j$, the factors $(1/2)_j$ cancel, giving \eqref{eq:density}. To compute the moments, first average $(1-Q)^s$ in the last beta law. Summing \eqref{eq:mixture} yields
+\[
+ \E[(1-Q)^s\mid t]=\frac{(b_r)_s}{(a)_s}(1-t)^a
+ {}_2F_1(a,a;a+s;t)
+ =\frac{(b_r)_s}{(a)_s}(1-t)^s {}_2F_1(s,s;a+s;t),
+\]
+by Euler's transformation. Integrating against $T$ gives \eqref{eq:moments}. All integrated series have nonnegative terms, and the last series has parametric excess $(r+n-1)/2>0$. Integer moments determine a distribution supported on $[0,1]$, proving the exchange symmetry. A matrix route first reduces the two-column Gram law to independent two-dimensional Wishart factors, as in Section~\ref{sec:reference-purity}, and then uses isotropy and weak commutation \cite[Section~III]{ik}. Arbitrary rectangular factors cannot simply be interchanged. \hfill$\square$
+
+\paragraph{Identification with a classical law.}
+Equation~\eqref{eq:density} belongs to the beta-hypergeometric family \cite{lp}. More specifically, Ly, Marsman and Wagenmakers \cite{ly} give the same factor in their integrated likelihood for the Pearson coefficient. In their unnumbered display after Eq.~(17), set the sample size to $r+1$, their $\alpha=(n-1)/2$, and their nuisance exponents to zero. Multiplying their likelihood ratio by the null signed-correlation density and changing variables from the signed correlation to its square gives \eqref{eq:density}. In the gravity calculation the law of the latent correlation follows from the surface sum.
+
+\paragraph{Finite checks.}
+For $r=n=2$, the hypergeometric series in \eqref{eq:mean} equals $\int_0^1\int_0^1(1-uv)^{-1/2}\,du\,dv=4(1-\log2)$, giving $F(2,2)=\log2$. An independent check for all $n\ge2$ is
+\begin{equation}
+ F(2,n)=(n-1)\int_0^1\frac{z^{n-2}}{1+z}\,dz .
+ \label{eq:ranktwo}
+\end{equation}
+Condition on the covariance eigenvalues $w_1,w_2$ of $AA^{\mathsf T}$. A polar integral for a two-dimensional Gaussian gives its normalised direction second-moment eigenvalues $\sqrt{w_i}/(\sqrt{w_1}+\sqrt{w_2})$ \cite{dtv}. The trace of the square of this second-moment matrix equals $1/(1+z)$ for $z=2\sqrt{w_1w_2}/(w_1+w_2)$. The real $2\times2$ Wishart density gives $z\sim\mathrm{Beta}(n-1,1)$; a derivation of the change of variables appears in the reference-state calculation below. For example, $F(2,3)=2(1-\log2)$. Identical preparations have $Q_{ii}=1$ in every nonempty sector.
+
+\section{What limits distinguishability?}\label{sec:interpret}
+We now combine the sectors, identify the residual mean overlap, and compare two ways of sampling realisations.
+\paragraph{The full ensemble and its residual error.}
+For a flat observer of rank $r\ge2$, multiply \eqref{eq:density} by the weights in \eqref{eq:pois} and sum from $n=2$. Complete the distribution with a point mass at $Q=1$ of size $\lambda/(e^\lambda-1)$ from $n=1$. This atom is the probability that two distinct labels encode exactly the same ray. The conditional mean is
+\begin{equation}
+ \overline Q_+(r,\lambda)=\frac{1}{e^\lambda-1}
+      \sum_{n=1}^{\infty}\frac{\lambda^n}{n!}\,F(r,n). \label{eq:full}
+\end{equation}
+At fixed $n$, the strong law applied to the $r$ rows of $A$ gives $Q\to T$ almost surely under a common coupling, hence $F(r,n)\to1/n$. Bounded convergence in \eqref{eq:full} yields the exact large-observer floor
+\begin{equation}
+ L(\lambda)=\E(1/N\mid N>0)
+ =\frac{\mathrm{Ei}(\lambda)-\gamma-\log\lambda}{e^\lambda-1}.
+ \label{eq:floor}
+\end{equation}
+Here $\gamma$ is Euler's constant, and the numerator is $\sum_{n\ge1}\lambda^n/(n\,n!)$. A larger observer can resolve directions within a finite gravitational sector more accurately, but two independent directions in that sector still have mean squared cosine $1/n$. At $\lambda=4$ the floor is $0.3296264$, while $1/\lambda=0.25$. In the semiclassical limit $S_0\to\infty$, $L(\lambda)\sim1/\lambda\sim e^{-2S_0}$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.85\linewidth]{overlap_floor.pdf}
+\caption{Mean normalised overlap of distinct matter labels for equally weighted observer records. Each solid curve averages the exact sector law over $N>0$. Dashed guides show the infinite-observer limits in \eqref{eq:floor}. The minimum allowed $\lambda$ is four, at $x=1/2$.}\label{fig:floor}
+\end{figure}
+
+With $r,n\to\infty$, the first mixed correction is
+\begin{equation}
+ F(r,n)=\frac1r+\frac1n-\frac{3}{rn}
+ +O\!\left(\frac1{r^2n}+\frac1{rn^2}\right). \label{eq:expansion}
+\end{equation}
+The first nonconstant summand in the hypergeometric factor of \eqref{eq:mean} is $2/[(r+2)(n+2)]$. The second is $24/[(r+2)(r+4)(n+2)(n+4)]$. For $r,n\ge2$ the successive-term ratio at index $j$ is $(j+1)(j+1/2)/[(j+1+r/2)(j+1+n/2)]\le[(j+1)/(j+2)]^2$, giving a uniform constant times the second term for the rest of the series. The first two terms of \eqref{eq:expansion} express the two sources of error seen by HUZ. Their sum alone can be inaccurate at small ranks.
+
+\paragraph{Observer weights and what is averaged.}
+For general $P$ and $n>0$, condition on $A$. The two columns are then independent Gaussian vectors of common covariance proportional to $P^{1/2}AA^{\mathsf T}P^{1/2}$. Let $\ell_1,\ldots,\ell_d$ be its positive eigenvalues. Reflection symmetry makes the second-moment matrix of a normalised column diagonal in that basis. Its eigenvalues are
+\begin{equation}
+ u_i=\E\frac{\ell_i g_i^2}{\sum_j\ell_j g_j^2}
+ =\int_0^\infty\frac{\ell_i}{1+2t\ell_i}\prod_j(1+2t\ell_j)^{-1/2}\,dt,
+ \qquad \E(Q\mid A,n)=\sum_i u_i^2, \label{eq:general}
+\end{equation}
+where the $g_i$ are independent standard normals. The integral inserts the Laplace formula for the reciprocal and uses Gaussian integration. This is the spatial sign covariance formula of D\"urre, Tyler and Vogel \cite[Proposition~3]{dtv}. It gives a one-dimensional quadrature with an outer Gaussian ensemble average for any real spectrum. Since $\sum_i u_i=1$, every spectrum obeys $\E(Q\mid A,n)\ge1/d\ge1/n$. Averaging gives the lower bound $L(\lambda)$, which flat observers attain in the limit. This is an ensemble bound on a mean. Individual pairs can have arbitrarily small squared overlap in dimensions two and above.
+
+A different sampling experiment favours realisations in proportion to $G_{ii}G_{jj}$. Its mean transition probability follows from \eqref{eq:raw}:
+\begin{equation}
+ \overline Q_{\rm weighted}
+ =\frac{\E G_{ij}^2}{\E(G_{ii}G_{jj})}
+ =\frac{s_2+(1+2s_2)/\lambda}{1+(1+2s_2)/\lambda}. \label{eq:weighted}
+\end{equation}
+At growing flat rank this tends to $1/(\lambda+1)$, which at $\lambda=4$ is $0.2$. This quantifies how the sampling convention changes the result. Every scale-invariant statistic of \eqref{eq:repr} averaged with \eqref{eq:pois} depends on $S_0$ only through $\lambda$. Conversely, for a fixed known flat rank $r\ge2$ the atom at one determines $\lambda$, since $\lambda/(e^\lambda-1)$ strictly decreases. Thus the exact ensemble overlap law identifies precisely the unordered pair $\{x,1-x\}$. An absolute mean norm distinguishes the two branches away from $x=1/2$. This identifiability statement assumes access to ensemble statistics.
+
+\input{general}
+\input{purity}
+\input{capacity}
+
+\paragraph{From sector size to the gravitational parameter.}
+For $S_0\to\infty$, Poisson concentration gives $N/\lambda\to1$ in probability, also conditional on $N>0$. With $k\to\infty$, the uniform criterion in Section~\ref{sec:capacity} therefore becomes $k/\lambda\to0$ and $k\|\Omega\|_{\rm op}\to0$. To see the necessity and sufficiency under mixing, restrict $N$ to $[(1-\epsilon)\lambda,(1+\epsilon)\lambda]$ for fixed $0<\epsilon<1$. For sufficiency, the conditional probability of an error exceeding any fixed positive threshold must tend to zero uniformly over the integer sector sizes in this interval. Otherwise there would be a subsequence $k_m,\lambda_m$ and sector sizes $n_m$ in the interval for which that probability stays bounded away from zero. Since $k_m/n_m\le k_m/[(1-\epsilon)\lambda_m]\to0$, Theorem~2 applied to the deterministic sequence $(k_m,n_m)$ gives a contradiction. The probability outside the interval tends to zero, so the uniform conditional bound implies the mixed limit. Conversely, if the mixed error tends to zero, choose typical sectors whose conditional errors tend to zero, using a diagonal choice of error thresholds. Theorem~2 on this deterministic sequence forces $k_m/n_m\to0$ and the observer-weight condition; because $n_m/\lambda_m$ stays between $1-\epsilon$ and $1+\epsilon$, it also forces $k_m/\lambda_m\to0$. This argument applies along every subsequence. Normalising the Gram matrix by its ensemble mean rather than its sector mean multiplies it by $N/\lambda$, which tends to one. The rays themselves are invariant under either scaling.
+
+\input{transfer}
+
+\section{Verification and physical scope}
+This section distinguishes finite computational checks from the analytic results and states the limits of their physical interpretation. The supplement contains scripts, seeds and outputs. Exact arithmetic checks the isolated four-boundary cycle, its symbolic genus sum, and repeated-label surface moments through eight boundaries. A direct thermal trace checks the weighted-coordinate representation. The baseline simulations use 70,000 draws for each of seven overlap cases, 120,000 for each of five Hermitian-state cases, and 50,000 for each of six reference-purity cases. The supplement also reports larger Hermitian-state validation runs, with their seed and acceptance tolerance, alongside the baseline results. Table~\ref{tab:checks} gives representative values.
+\begin{table}[htbp]\centering\small
+\begin{tabular}{@{}lll@{}}\toprule
+Observable and parameters & Formula evaluation & Simulation \\\midrule
+Mean overlap, $(r,n)=(3,5)$ & $0.4271827540$ & $0.42609\pm0.00123$ \\
+Mean reference purity, $(r,n,m)=(3,5,2)$ & $0.80372$ & $0.80364\pm0.00064$ \\
+Mean purity, $(r,n,m)=(2,2,2)$ & $0.91596559$ & $0.91524\pm0.00054$ \\\bottomrule
+\end{tabular}
+\caption{Floating-point evaluations of analytic formulas and direct sampling. The displayed uncertainties are Monte Carlo standard errors, not certified error bounds. The overlap and purity programs give the complete cases.}\label{tab:checks}
+\end{table}
+For the specified four-record complex mixed state in the supplement, quadrature gives $0.447668$, or $0.351900$ after removing its imaginary part. In the equal-purity construction, 100 draws at $k=256$ give median worst probabilities $0.0150$ (flat) and $0.1129$ (one heavy record). The finite-heavy-weight check also constructs extremal-angle witnesses with heavy weights in both factors. Quadrature convergence and special-function evaluations are floating-point evidence, not certified digits. The overlap series bounds truncation but not roundoff. The probability laws and asymptotic theorems follow from the derivations; finite runs do not establish those limits.
+
+Three limits on interpretation matter. First, the surface weight \eqref{eq:wb} and free endpoint pairings make the model exactly summable. Jackiw--Teitelboim gravity weights geometric moduli and propagating worldlines; its connected correlators would have to replace \eqref{eq:wb} before its finite-entropy floor could be inferred. Second, the probability in \eqref{eq:Q} concerns a specified projector on encoded pure states. Implementing every projector or finding the worst pair may demand information that an internal observer cannot access. The improved-operator constructions of Higginbotham \cite{higginbotham} address reconstruction choices beyond the fixed encoding studied here. Third, a statistical representation of the path integral supplies probabilities across realisations. In a completely specified realisation every entry of $G$ already has a value.
+
+Within these limits the normalisation question has a concrete answer. More observer records suppress one contribution to overlap. They cannot remove the finite dimension through which the matter amplitudes pass. When the desired prediction concerns all superpositions, a single unusually probable record imposes a further restriction invisible to a fixed-pair variance. This distinction can be used to compare observer rules in other models once their joint amplitude measures are available.
+
+\paragraph{Research materials.}
+The accompanying source and verification archive contains all scripts used for the numerical results. No observational data were used. The text and original numerical data are dedicated to the public domain under CC0-1.0; the original code is licensed under MIT.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{huz} D. Harlow, M. Usatyuk and Y. Zhao (2026). Quantum mechanics and observers for gravity in a closed universe. \emph{JHEP}, 02, 108. \url{https://doi.org/10.1007/JHEP02(2026)108}
+\bibitem{akers} C. Akers, G. Bueller, O. DeWolfe, K. Higginbotham, J. Reinking and R. Rodriguez (2025). On observers in holographic maps. \emph{JHEP}, 05, 201. \url{https://doi.org/10.1007/JHEP05(2025)201}
+\bibitem{higginbotham} K. Higginbotham (2026). Helping observers in closed universes reach their full potential. \emph{JHEP}, 03, 183. \url{https://doi.org/10.1007/JHEP03(2026)183}
+\bibitem{harlow} D. Harlow (2026). Observers, $\alpha$-parameters, and the Hartle--Hawking state. \url{https://arxiv.org/abs/2602.03835}
+\bibitem{pty} C. Peng, J. Tian and J. Yu (2021). Baby universes, ensemble averages and factorizations with matters. \url{https://arxiv.org/abs/2111.14856}
+\bibitem{uwz} M. Usatyuk, Z.-Y. Wang and Y. Zhao (2024). Closed universes in two dimensional gravity. \emph{SciPost Physics}, 17, 051. \url{https://doi.org/10.21468/SciPostPhys.17.2.051}
+\bibitem{ko} S. Kang and H.-S. Oh (2024). Spherical random projection. \emph{JRSS B}, 86, 1364--1382. \url{https://doi.org/10.1093/jrsssb/qkae035}
+\bibitem{lp} G. Letac and M. Piccioni (2012). Random continued fractions with beta-hypergeometric distribution. \emph{Annals of Probability}, 40, 1105--1134. \url{https://doi.org/10.1214/10-AOP642}
+\bibitem{ly} A. Ly, M. Marsman and E.-J. Wagenmakers (2018). Analytic posteriors for Pearson's correlation coefficient. \emph{Statistica Neerlandica}, 72, 4--13. \url{https://doi.org/10.1111/stan.12111}
+\bibitem{ik} J. R. Ipsen and M. Kieburg (2014). Weak commutation relations and eigenvalue statistics for products of rectangular random matrices. \emph{Physical Review E}, 89, 032106. \url{https://doi.org/10.1103/PhysRevE.89.032106}
+\bibitem{dtv} A. D\"urre, D. E. Tyler and D. Vogel (2016). On the eigenvalues of the spatial sign covariance matrix in more than two dimensions. \emph{Statistics \& Probability Letters}, 111, 80--85. \url{https://doi.org/10.1016/j.spl.2016.01.009}
+\bibitem{zpn} K. \.Zyczkowski, K. A. Penson, I. Nechita and B. Collins (2011). Generating random density matrices. \emph{Journal of Mathematical Physics}, 52, 062201. \url{https://arxiv.org/abs/1010.3570}
+\bibitem{czl} W. Cui, X. Zhang and Y. Liu (2019). Covariance matrix estimation from linearly-correlated Gaussian samples. \url{https://doi.org/10.1109/TSP.2019.2903019}
+\bibitem{eth} D. L. Jafferis et al. (2023). Matrix models for eigenstate thermalization. \emph{Physical Review X}, 13, 031033. \url{https://doi.org/10.1103/PhysRevX.13.031033}
+\bibitem{smith} M. D. Smith (1989). On the expectation of a ratio of quadratic forms in normal variables. \emph{Journal of Multivariate Analysis}, 31, 244--257. \url{https://doi.org/10.1016/0047-259X(89)90065-1}
+\bibitem{ls} M. Lin and G. Sinnamon (2012). The generalized Wielandt inequality in inner product spaces. \emph{Eurasian Mathematical Journal}, 3, 72--85. \url{https://arxiv.org/abs/1201.6294}
+\bibitem{chiani} M. Chiani (2014). Distribution of the largest eigenvalue for real Wishart and Gaussian random matrices and a simple approximation for the Tracy--Widom distribution. \emph{Journal of Multivariate Analysis}, 129, 69--81. \url{https://doi.org/10.1016/j.jmva.2014.04.002}
+\bibitem{bgn} F. Benaych-Georges and R. R. Nadakuditi (2011). The eigenvalues and eigenvectors of finite, low rank perturbations of large random matrices. \emph{Advances in Mathematics}, 227, 494--521. \url{https://arxiv.org/abs/0910.2120}
+\end{thebibliography}
+\end{document}

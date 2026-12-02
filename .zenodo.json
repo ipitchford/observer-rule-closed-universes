@@ -1,0 +1,104 @@
+{
+ "title": "Normalised observer overlaps in a closed-universe model",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "description": "<p><strong>Unrefereed research candidate.</strong> Exact probabilities and uniform preservation of prescribed matter spaces.</p><p><strong>Context.</strong> An observer may prepare two matter states that ordinary quantum mechanics treats as perfectly distinct. In the closed-universe observer prescription of Harlow, Usatyuk and Zhao (HUZ, JHEP 02 (2026) 108), gravity changes their norms and their overlap. The transition probability requires normalising both states in the same realisation before averaging; averaging raw inner products answers a different question.</p><p><strong>Results.</strong> In a two-dimensional topological model with free worldlines and HUZ surface rules, the amplitudes are the Peng&ndash;Tian&ndash;Yu Poisson mixture of Gaussian-product (doubleton) ensembles. In each sector the normalised squared overlap follows a classical correlation distribution; its residual mean becomes the conditional mean of 1/n for many observer records. At Poisson mean four the residual mean squared overlap for a large flat observer is about 0.3296264 when conditioned on nonzero preparations, and 0.2 under norm-weighted sampling; these are different ensemble experiments. The connected four-boundary coefficient is x(1&minus;x) under the stated surface rules, a discrepancy with the printed x(1+x) confined to the genus factor. For a prescribed matter space of dimension k &rarr; &infin;, the unchanged encoding preserves every state uniformly if and only if k/n &rarr; 0 and k times the largest observer weight &rarr; 0. Two observers with the same purity can have different worst-case errors (limiting worst squared overlap 1/9 versus 0), and finitely many heavy weights give an explicit limiting error [C/(2+C)]<sup>2</sup>.</p><p><strong>Scope and assurance.</strong> The setting has independent real Gaussian amplitudes, deterministic observer weights and a matter space chosen independently of the amplitudes. The result concerns the fixed encoding, not optimized observer operations. The Hermitian-density treatment is a mathematical extension; the thermal example assumes a joint Gaussian probe law that an ETH second moment alone does not supply. No universal limit on observers in interacting quantum gravity follows. Assurance: written proofs; eight programs (exact arithmetic, numerical integration, seeded simulation) replayed under python and python -O with negative controls; internal AI-assisted review (Codex gpt-6-astra lead, five-role review and proof checks) and a Claude cross-model audit recorded as AI-assisted adversarial review. Not peer reviewed; no independent external verification is claimed.</p><p>Author: Anonymous. Text, figure and data CC0-1.0; code MIT.</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-12-02",
+ "doi": "10.5281/zenodo.24763828",
+ "keywords": [
+  "closed universe",
+  "observers",
+  "quantum gravity",
+  "baby universes",
+  "random matrices",
+  "Gaussian-product ensemble",
+  "correlation distribution",
+  "quantum error correction"
+ ],
+ "notes": "Code (*.py and the CI workflow) is MIT; prose, manuscript, figure, bibliography, results and records are CC0-1.0.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/observer-rule-closed-universes/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/observer-rule-closed-universes/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1007/JHEP02(2026)108",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP05(2025)201",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP03(2026)183",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.21468/SciPostPhys.17.2.051",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1093/jrsssb/qkae035",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1214/10-AOP642",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1111/stan.12111",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/PhysRevE.89.032106",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/j.spl.2016.01.009",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1109/TSP.2019.2903019",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/PhysRevX.13.031033",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/0047-259X(89)90065-1",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/j.jmva.2014.04.002",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+# SPDX-License-Identifier: MIT
+name: Replay
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+jobs:
+  replay:
+    name: Manifest; eight programs under python and python -O; output comparison; negative controls
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check MANIFEST.sha256
+        run: sha256sum -c MANIFEST.sha256
+      - name: Install pinned packages
+        run: python3 -m pip install --quiet -r requirements.txt
+      - name: Full suite, normal and optimized, in new output directories
+        run: |
+          set -e
+          python3 -I -c 'import sys, numpy, scipy, matplotlib, mpmath, sympy; print(sys.version); print(numpy.__version__, scipy.__version__, matplotlib.__version__, mpmath.__version__, sympy.__version__)'
+          python3 -I -B run_checks.py --out-dir "$RUNNER_TEMP/normal"
+          python3 -I -B -O run_checks.py --out-dir "$RUNNER_TEMP/optimized"
+      - name: Compare outputs with the shipped files (exact structure and strings; floats within 1e-9 relative; figure regenerated)
+        run: |
+          set -e
+          python3 -I -B -O compare_outputs.py "$RUNNER_TEMP/normal"
+          python3 -I -B -O compare_outputs.py "$RUNNER_TEMP/optimized"
+      - name: Negative controls (each altered copy must fail under -O with no success receipt)
+        run: |
+          set -e
+          for k in four general; do mkdir -p "$RUNNER_TEMP/neg/$k"; cp verification_support.py "$RUNNER_TEMP/neg/$k/"; done
+          cp verify_four_boundary.py "$RUNNER_TEMP/neg/four/"; cp verify_general_observer.py "$RUNNER_TEMP/neg/general/"
+          cd "$RUNNER_TEMP/neg"
+          sed -i 's/^check(cycle == {(4,): 1}, /check(cycle == {(4,): 2}, /' four/verify_four_boundary.py
+          sed -i 's/^        trial = direct(n,omega,1000000,rng)$/        trial = direct(n,omega,1000000,rng) + 0.1/' general/verify_general_observer.py
+          ! cmp -s four/verify_four_boundary.py "$GITHUB_WORKSPACE/verify_four_boundary.py"
+          ! cmp -s general/verify_general_observer.py "$GITHUB_WORKSPACE/verify_general_observer.py"
+          for k in four general; do
+            cd "$RUNNER_TEMP/neg/$k"
+            if MPLCONFIGDIR="$RUNNER_TEMP/mpl" python3 -B -O verify_*.py --out-dir out > run.log 2>&1; then echo "$k accepted an altered value"; exit 1; fi
+            grep -q AssertionError run.log; test ! -e out/receipt.json; echo "$k: alteration rejected"
+          done
+      - name: Working tree unchanged
+        run: test -z "$(git status --porcelain)"

@@ -1,0 +1,72 @@
+{
+  "seed": 2026120207,
+  "p_strengths": [
+    1.5,
+    0.5
+  ],
+  "w_strengths": [
+    1.0,
+    0.25
+  ],
+  "statistics": [
+    "minimum_eigenvalue",
+    "maximum_eigenvalue",
+    "worst_probability"
+  ],
+  "limiting_distinguished_eigenvalues": [
+    "5/2",
+    "2",
+    "3/2",
+    "5/4"
+  ],
+  "limiting_minimum": "1",
+  "limiting_worst_probability": "9/49",
+  "samples": [
+    {
+      "k": 16,
+      "trials": 200,
+      "mean": [
+        0.6999809542289807,
+        2.658100316876743,
+        0.33048634778916686
+      ],
+      "standard_errors": [
+        0.0009776686507218348,
+        0.043517817916680024,
+        0.005990730567676211
+      ],
+      "max_angle_identity_residual": 1.3600232051658168e-15
+    },
+    {
+      "k": 64,
+      "trials": 120,
+      "mean": [
+        0.9114689082925894,
+        2.527701819260925,
+        0.21967369149160926
+      ],
+      "standard_errors": [
+        0.00014885674038483937,
+        0.023291347985228434,
+        0.0032755751115464437
+      ],
+      "max_angle_identity_residual": 1.304512053934559e-15
+    },
+    {
+      "k": 256,
+      "trials": 60,
+      "mean": [
+        0.9767564633239848,
+        2.515443065529215,
+        0.19390305090461615
+      ],
+      "standard_errors": [
+        2.1175183459329505e-05,
+        0.01625181437942195,
+        0.0022751381625079835
+      ],
+      "max_angle_identity_residual": 8.049116928532385e-16
+    }
+  ],
+  "assurance": "Finite examples; asymptotic conclusion rests on the proof."
+}

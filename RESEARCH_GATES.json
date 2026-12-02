@@ -1,0 +1,369 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled 2 December 2026 for 0.1.0-candidate from the dated source reading, later-work searches and corpus comparison of the internal AI-assisted preparation (Codex gpt-6-astra lead), the claim-to-evidence binding, the Claude cross-model audit and the paper. It records scrutiny performed, not historical priority.",
+ "contributionMap": [
+  {
+   "claim": "In the free-worldline topological model with HUZ surface rules, the amplitudes are the Peng-Tian-Yu Gaussian-product (doubleton) ensemble Z = sqrt(x) A B with Poisson mean 1/[x(1-x)]; in a sector of observer records r and intermediate dimension n the normalised squared overlap of two orthogonal preparations follows a classical correlation distribution, with residual mean the conditional mean of 1/n as r grows",
+   "unit": "identification",
+   "paperLocation": "Sections 2-4; Theorem 1; Eqs. (2)-(13)",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works and three direct later works, read in full by members of the internal team",
+     "query": "HUZ surface rules, normalised ratio, printed four-boundary coefficient, Appendix B code; PTY Eqs. (4.20), (4.29); Akers et al., Higginbotham and Harlow (2026) observer prescriptions; Ly et al. after Eq. (17); Letac-Piccioni family; DTV Prop. 3; Cui-Zhang-Liu Thm. 1; Lin-Sinnamon Cor. 2.7 and Prop. 3.3; Zyczkowski et al. Eqs. (3), (30); Kang-Oh Prop. 3.1; Chiani Eq. (1); Geng arXiv:2610.10667v1"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher pages, Inspire, author repositories); the Semantic Scholar connector was blocked by execution policy, so citation-index completeness is not claimed",
+     "query": "HUZ title and arXiv:2501.02359 with normalized/normalised, overlap, correlation, correction, erratum, 2026; weighted or compound Wishart capacity; finite spikes in products of Gaussian matrices; vanishing-aspect-ratio products; beta-hypergeometric and correlation-coefficient laws"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the Evidence Press corpus (CORPUS.tsv and all published release pages), read-only text search",
+     "query": "observer; Harlow; closed universe; Wishart; overlap; baby universe"
+    }
+   ],
+   "closestPriorWork": "Peng-Tian-Yu 2021 (the Poisson mixture of doubleton ensembles); Letac-Piccioni 2012 and Ly-Marsman-Wagenmakers 2018 (the beta-hypergeometric correlation law); HUZ 2026 (the observer prescription and the normalisation question)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the probability law and ensemble are credited; the evaluation of HUZ normalised probability with this law, its conditioned Poisson mixture and the sampling-convention distinction were not found in the searches"
+  },
+  {
+   "claim": "The connected four-boundary coefficient after extracting h^2 is x(1-x) under the stated surface rules, whereas HUZ prints x(1+x); the label and pairing multiplicities agree with HUZ, so the discrepancy is confined to the genus factor",
+   "unit": "statement",
+   "paperLocation": "Section 2, Eq. (6); four_boundary_exact.json",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works and three direct later works, read in full by members of the internal team",
+     "query": "HUZ surface rules, normalised ratio, printed four-boundary coefficient, Appendix B code; PTY Eqs. (4.20), (4.29); Akers et al., Higginbotham and Harlow (2026) observer prescriptions; Ly et al. after Eq. (17); Letac-Piccioni family; DTV Prop. 3; Cui-Zhang-Liu Thm. 1; Lin-Sinnamon Cor. 2.7 and Prop. 3.3; Zyczkowski et al. Eqs. (3), (30); Kang-Oh Prop. 3.1; Chiani Eq. (1); Geng arXiv:2610.10667v1"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher pages, Inspire, author repositories); the Semantic Scholar connector was blocked by execution policy, so citation-index completeness is not claimed",
+     "query": "HUZ title and arXiv:2501.02359 with normalized/normalised, overlap, correlation, correction, erratum, 2026; weighted or compound Wishart capacity; finite spikes in products of Gaussian matrices; vanishing-aspect-ratio products; beta-hypergeometric and correlation-coefficient laws"
+    }
+   ],
+   "closestPriorWork": "HUZ 2026 Eq. (4.12) and the discussion following Eq. (4.11); HUZ Eq. (4.7) uses the same genus rule at two boundaries; Harlow 2026 writes a connected multi-boundary weight of the same form",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "a discrepancy under the stated surface rules only; no acknowledged correction by the authors or publisher was found or is claimed"
+  },
+  {
+   "claim": "For a prescribed matter space of dimension k growing to infinity, chosen independently of the amplitudes, the fixed Gaussian-product encoding preserves every state uniformly if and only if k/n -> 0 and k times the largest observer weight -> 0; same-purity observers can have different worst-case errors (limit 1/9 versus 0)",
+   "unit": "statement",
+   "paperLocation": "Theorem 2; Section 6, Eqs. (20)-(24)",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works and three direct later works, read in full by members of the internal team",
+     "query": "HUZ surface rules, normalised ratio, printed four-boundary coefficient, Appendix B code; PTY Eqs. (4.20), (4.29); Akers et al., Higginbotham and Harlow (2026) observer prescriptions; Ly et al. after Eq. (17); Letac-Piccioni family; DTV Prop. 3; Cui-Zhang-Liu Thm. 1; Lin-Sinnamon Cor. 2.7 and Prop. 3.3; Zyczkowski et al. Eqs. (3), (30); Kang-Oh Prop. 3.1; Chiani Eq. (1); Geng arXiv:2610.10667v1"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher pages, Inspire, author repositories); the Semantic Scholar connector was blocked by execution policy, so citation-index completeness is not claimed",
+     "query": "HUZ title and arXiv:2501.02359 with normalized/normalised, overlap, correlation, correction, erratum, 2026; weighted or compound Wishart capacity; finite spikes in products of Gaussian matrices; vanishing-aspect-ratio products; beta-hypergeometric and correlation-coefficient laws"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the Evidence Press corpus (CORPUS.tsv and all published release pages), read-only text search",
+     "query": "observer; Harlow; closed universe; Wishart; overlap; baby universe"
+    }
+   ],
+   "closestPriorWork": "Cui-Zhang-Liu 2019 (compound-Wishart concentration); Akers et al. 2025 and Higginbotham 2026 (other observer prescriptions and improved reconstruction); HUZ Appendix B (structured code)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "concerns the unchanged encoding, not optimized observer operations; no global priority claim"
+  },
+  {
+   "claim": "With finitely many heavy observer weights in both independent factors, the top eigenvalues converge to 1 + c_j and 1 + d_l, all others to 1, and the worst squared overlap to [C/(2+C)]^2 (9/49 in the stated example)",
+   "unit": "statement",
+   "paperLocation": "Proposition 3, Section 6.1",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works and three direct later works, read in full by members of the internal team",
+     "query": "HUZ surface rules, normalised ratio, printed four-boundary coefficient, Appendix B code; PTY Eqs. (4.20), (4.29); Akers et al., Higginbotham and Harlow (2026) observer prescriptions; Ly et al. after Eq. (17); Letac-Piccioni family; DTV Prop. 3; Cui-Zhang-Liu Thm. 1; Lin-Sinnamon Cor. 2.7 and Prop. 3.3; Zyczkowski et al. Eqs. (3), (30); Kang-Oh Prop. 3.1; Chiani Eq. (1); Geng arXiv:2610.10667v1"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher pages, Inspire, author repositories); the Semantic Scholar connector was blocked by execution policy, so citation-index completeness is not claimed",
+     "query": "HUZ title and arXiv:2501.02359 with normalized/normalised, overlap, correlation, correction, erratum, 2026; weighted or compound Wishart capacity; finite spikes in products of Gaussian matrices; vanishing-aspect-ratio products; beta-hypergeometric and correlation-coefficient laws"
+    }
+   ],
+   "closestPriorWork": "Benaych-Georges-Nadakuditi 2011 (finite-rank perturbations of large random matrices)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "presented as a finite-rank consequence in this model, not as new general random-matrix theory"
+  },
+  {
+   "claim": "Method: weighted Gaussian concentration over a net for sufficiency, a heavy-row Rayleigh-quotient obstruction and a variance bound for necessity, a trace anchor, and the sharp Wielandt angle inequality converting extreme eigenvalues into a maximum transition probability",
+   "unit": "method",
+   "paperLocation": "Section 6",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works and three direct later works, read in full by members of the internal team",
+     "query": "HUZ surface rules, normalised ratio, printed four-boundary coefficient, Appendix B code; PTY Eqs. (4.20), (4.29); Akers et al., Higginbotham and Harlow (2026) observer prescriptions; Ly et al. after Eq. (17); Letac-Piccioni family; DTV Prop. 3; Cui-Zhang-Liu Thm. 1; Lin-Sinnamon Cor. 2.7 and Prop. 3.3; Zyczkowski et al. Eqs. (3), (30); Kang-Oh Prop. 3.1; Chiani Eq. (1); Geng arXiv:2610.10667v1"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "web search (arXiv, publisher pages, Inspire, author repositories); the Semantic Scholar connector was blocked by execution policy, so citation-index completeness is not claimed",
+     "query": "HUZ title and arXiv:2501.02359 with normalized/normalised, overlap, correlation, correction, erratum, 2026; weighted or compound Wishart capacity; finite spikes in products of Gaussian matrices; vanishing-aspect-ratio products; beta-hypergeometric and correlation-coefficient laws"
+    }
+   ],
+   "closestPriorWork": "Lin-Sinnamon 2012 (sharp Wielandt inequality); Cui-Zhang-Liu 2019 (concentration); Durre-Tyler-Vogel 2016 (spatial-sign integral)",
+   "verdict": "known-cited",
+   "verdictNote": "each tool is credited; their combination for the uniform criterion in this observer model is the contribution"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "Harlow, D., Usatyuk, M. and Zhao, Y., JHEP 02 (2026) 108",
+   "usedFor": "observer prescription, surface rules, normalised ratio, printed coefficient, Appendix B code",
+   "readWhat": "published 47-page paper including appendices; printed p. 18 confirmed against the journal PDF",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP02(2026)108",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Peng, C., Tian, J. and Yu, J., arXiv:2111.14856",
+   "usedFor": "Poisson mixture of Gaussian-product (doubleton) ensembles",
+   "readWhat": "82 pages and appendices; Eqs. (4.20), (4.29), source-block substitution",
+   "evidenceLocator": "https://arxiv.org/abs/2111.14856",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Usatyuk, M., Wang, Z.-Y. and Zhao, Y., SciPost Phys. 17 (2024) 051",
+   "usedFor": "Poisson parameter; discrete label versus complete realisation",
+   "readWhat": "arXiv:2402.00098v3 with appendices",
+   "evidenceLocator": "https://doi.org/10.21468/SciPostPhys.17.2.051",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Akers, C. et al., JHEP 05 (2025) 201",
+   "usedFor": "comparison of observer prescriptions",
+   "readWhat": "whole paper",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP05(2025)201",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Higginbotham, K., JHEP 03 (2026) 183",
+   "usedFor": "improved reconstruction versus the unchanged encoding",
+   "readWhat": "whole published paper",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP03(2026)183",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Harlow, D., arXiv:2602.03835",
+   "usedFor": "later observer construction; connected-weight corroboration",
+   "readWhat": "whole paper",
+   "evidenceLocator": "https://arxiv.org/abs/2602.03835",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Kang, S. and Oh, H.-S., JRSS B 86 (2024) 1364-1382",
+   "usedFor": "spherical Beta law; uncentred versus centred sample-size convention",
+   "readWhat": "main article, Sec. 3.2 and Prop. 3.1 (supplement not used)",
+   "evidenceLocator": "https://doi.org/10.1093/jrsssb/qkae035",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Letac, G. and Piccioni, M., Ann. Probab. 40 (2012) 1105-1134",
+   "usedFor": "beta-hypergeometric family",
+   "readWhat": "whole paper",
+   "evidenceLocator": "https://doi.org/10.1214/10-AOP642",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Ly, A., Marsman, M. and Wagenmakers, E.-J., Stat. Neerl. 72 (2018) 4-13",
+   "usedFor": "correlation likelihood parameter substitution",
+   "readWhat": "whole paper, appendix and references",
+   "evidenceLocator": "https://doi.org/10.1111/stan.12111",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Ipsen, J. R. and Kieburg, M., Phys. Rev. E 89 (2014) 032106",
+   "usedFor": "induced-square reduction and weak commutation",
+   "readWhat": "arXiv:1310.4154v2 with appendix",
+   "evidenceLocator": "https://doi.org/10.1103/PhysRevE.89.032106",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Durre, A., Tyler, D. E. and Vogel, D., Stat. Probab. Lett. 111 (2016) 80-85",
+   "usedFor": "spatial-sign covariance integral",
+   "readWhat": "arXiv:1512.02863v2; Proposition 3",
+   "evidenceLocator": "https://doi.org/10.1016/j.spl.2016.01.009",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Zyczkowski, K., Penson, K. A., Nechita, I. and Collins, B., J. Math. Phys. 52 (2011) 062201",
+   "usedFor": "existing trace-normalised matrix-product state ensemble",
+   "readWhat": "arXiv:1010.3570v2 with both appendices; Eqs. (3), (30), Appendix B",
+   "evidenceLocator": "https://arxiv.org/abs/1010.3570",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Cui, W., Zhang, X. and Liu, Y. (2019), DOI 10.1109/TSP.2019.2903019",
+   "usedFor": "compound-Wishart concentration",
+   "readWhat": "arXiv:1808.01123v2; Theorem 1 and Appendix A",
+   "evidenceLocator": "https://doi.org/10.1109/TSP.2019.2903019",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Jafferis, D. L. et al., Phys. Rev. X 13 (2023) 031033",
+   "usedFor": "ETH second moments do not fix a joint Gaussian probe law",
+   "readWhat": "arXiv:2209.02130v2, Secs. 1-5 and references",
+   "evidenceLocator": "https://doi.org/10.1103/PhysRevX.13.031033",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Smith, M. D., J. Multivariate Anal. 31 (1989) 244-257",
+   "usedFor": "antecedent for ratios of Gaussian quadratic forms",
+   "readWhat": "whole published paper",
+   "evidenceLocator": "https://doi.org/10.1016/0047-259X(89)90065-1",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Lin, M. and Sinnamon, G., Eurasian Math. J. 3 (2012) 72-85",
+   "usedFor": "sharp Wielandt angle inequality",
+   "readWhat": "arXiv:1201.6294v1; Cor. 2.7 and Prop. 3.3",
+   "evidenceLocator": "https://arxiv.org/abs/1201.6294",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Chiani, M., J. Multivariate Anal. 129 (2014) 69-81",
+   "usedFor": "real Wishart density giving the eigenvalue-ratio Beta law",
+   "readWhat": "targeted check of Eq. (1) during the audit actions",
+   "evidenceLocator": "https://doi.org/10.1016/j.jmva.2014.04.002",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Benaych-Georges, F. and Nadakuditi, R. R., Adv. Math. 227 (2011) 494-521",
+   "usedFor": "context for finite-rank perturbations",
+   "readWhat": "targeted check of the finite-rank results during the audit actions",
+   "evidenceLocator": "https://arxiv.org/abs/0910.2120",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Geng, H., arXiv:2610.10667v1",
+   "usedFor": "overlap screening (not cited in the paper)",
+   "readWhat": "whole paper including footnotes, captions and references; its Goldstone construction does not supply the probability law or uniform theorem",
+   "evidenceLocator": "https://arxiv.org/abs/2610.10667v1",
+   "date": "2026-12-02"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "Free-worldline topological model with independent real Gaussian amplitudes; JT gravity and interacting quantum gravity are outside the scope",
+   "closingQuestion": "Do the probability law and uniform criterion persist with interacting matter or dynamical gravity?",
+   "triedOrSearched": "scoped in the abstract, Section 8, ASSURANCE.md",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "outside the stated model",
+   "whyNotClosedNow": "requires a different model and new research"
+  },
+  {
+   "limitation": "The uniform theorem concerns the unchanged encoding, not observer operations optimized for discrimination",
+   "closingQuestion": "What is the optimal discrimination capacity over all observer operations?",
+   "triedOrSearched": "distinguished from Akers et al. and Higginbotham in Sections 1 and 8",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "a different optimization problem",
+   "whyNotClosedNow": "requires new research"
+  },
+  {
+   "limitation": "Hermitian (complex) observer densities are a mathematical extension requiring a compatible real structure",
+   "closingQuestion": "Which physical observers admit such a real structure?",
+   "triedOrSearched": "stated in Section 4.1 and Theorem 2 extension",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "physical interpretation beyond the model",
+   "whyNotClosedNow": "requires physical modelling"
+  },
+  {
+   "limitation": "The thermal example assumes a joint Gaussian probe law; an ETH second moment alone does not supply it",
+   "closingQuestion": "Does the intermediate criterion hold for non-Gaussian ETH probes?",
+   "triedOrSearched": "stated in Section 7 with Jafferis et al.",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "extra model assumption",
+   "whyNotClosedNow": "requires new research"
+  },
+  {
+   "limitation": "Numerical quadrature, hypergeometric values and Monte Carlo results are not interval-certified",
+   "closingQuestion": "Can the reported decimals be certified with interval arithmetic?",
+   "triedOrSearched": "no paper claim depends on certified decimals; exact values (log 2, 2(1-log 2), Catalan constant, 1/9, 9/49) are derived analytically",
+   "estimatedCost": "about one day",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "illustrative values only; universal claims rest on proofs",
+   "whyNotClosedNow": "not needed for any claim"
+  },
+  {
+   "limitation": "A broader spectral phase diagram beyond finitely many heavy weights was not pursued",
+   "closingQuestion": "What is the limiting worst overlap for growing numbers of heavy weights?",
+   "triedOrSearched": "Proposition 3 covers finitely many heavy weights",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "outside the bounded extension",
+   "whyNotClosedNow": "requires new research"
+  },
+  {
+   "limitation": "Bare assertions would vanish under python -O",
+   "closingQuestion": "Do all checks stay active and reject wrong values under -O?",
+   "triedOrSearched": "explicit check function; normal and -O suites (2,728 checks each); altered four-boundary and Hermitian programs exit 1 without a success receipt",
+   "estimatedCost": "minutes",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Loose Monte Carlo gate and two residuals near three standard errors in the Hermitian check",
+   "closingQuestion": "Is the agreement robust with more draws and a tighter gate?",
+   "triedOrSearched": "1,000,000 draws per case, seed 2714412, gate 4 SE + 2e-8; nonconstant residuals within 1.01 SE",
+   "estimatedCost": "minutes",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The four-boundary discrepancy with the printed HUZ coefficient could be a convention mismatch",
+   "closingQuestion": "Do the label and pairing multiplicities agree with HUZ?",
+   "triedOrSearched": "exact labelled-partition enumeration and symbolic genus sum; cross-model audit matched the multiplicities to HUZ; discrepancy confined to the genus factor",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "HUZ page locator for the normalised ratio",
+   "closingQuestion": "Is printed p. 18 correct?",
+   "triedOrSearched": "confirmed against the journal PDF page mapping and footer",
+   "estimatedCost": "minutes",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  }
+ ],
+ "extensionScout": {
+  "by": "the internal Codex review and the lead",
+  "date": "2026-12-02",
+  "proposals": [
+   "finitely many heavy observer weights with an explicit limiting error",
+   "exact four-boundary enumeration independent of the original surface script",
+   "general weighted intermediate factor",
+   "broader spectral phase diagram"
+  ],
+  "actions": [
+   "done: Proposition 3",
+   "done: verify_four_boundary.py",
+   "done: Section 6.1",
+   "not pursued: outside the bounded extension"
+  ]
+ }
+}
